@@ -700,4 +700,3 @@ if __name__ == "__main__":
     
     threading.Thread(target=hourly_backup_task, daemon=True).start()
     bot.infinity_polling(timeout=10, long_polling_timeout=5)
-
